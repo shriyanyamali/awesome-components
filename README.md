@@ -11,7 +11,7 @@
 6. [Material Tailwind](https://www.material-tailwind.com/)
 7. [Shuffle](https://shuffle.dev/)
 8. [Bard UI](https://www.bardui.com/)
-9. [Buttons Ibelick](https://buttons.ibelick.com/)_
+9. [Buttons Ibelick](https://buttons.ibelick.com/)
 
 ## Next.js Component Libraries
 
